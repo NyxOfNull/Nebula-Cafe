@@ -1,0 +1,382 @@
+/* global  */
+html {
+    scroll-behavior: smooth;
+}
+
+::selection {
+    background-color: #54362C;
+    color: #EDE6D0;
+}
+
+body {
+    font-family: "Courgette", cursive;
+}
+/* global  */
+
+/* navbar start  */
+.navbar {
+    background: #18020C;
+}
+
+.navbar-nav {
+    padding-left: revert;
+}
+
+.navbar-brand {
+    font-size: clamp(1.2rem, 3vw, 1.4rem);
+}
+
+.navbar-brand img {
+    height: clamp(40px, 4vw, 50px);
+    transition: transform 0.5s ease-in-out;
+}
+
+.navbar-brand img:hover {
+    transform: rotate(10deg) scale(1.1);
+    cursor: pointer;
+}
+
+h1 img {
+    transition: transform 0.5s ease-in-out;
+}
+
+h1 img:hover {
+    transform: rotate(10deg) scale(1.1);
+
+    cursor: pointer;
+
+}
+
+.navbar-brand {
+    font-family: "Gluten", "Pacifico", cursive;
+    color: white;
+}
+
+.navbar-brand:hover {
+    color: #EDE6D0;
+}
+
+@media (min-width: 768px) {
+
+    .navbar-brand {
+        text-align: center;
+        display: flex;
+        align-items: center;
+    }
+}
+
+.navbar-toggler {
+    width: fit-content;
+    color: white;
+}
+
+.navbar-toggler:hover {
+    color: #EDE6D0;
+}
+
+.collapse .nav-link {
+    font-size: clamp(1.2rem, 3vw, 1.4rem);
+    color: white;
+}
+
+.collapse .nav-link:hover {
+    color: #EDE6D0;
+}
+
+/* navbar end  */
+
+/* hero start  */
+
+#Hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url(Images/background.png) no-repeat center / cover;
+    background: radial-gradient(circle at center,
+            #3c28191a 0%,
+            #3c281943 40%,
+            #3c281966 80%), url(Images/background.png) no-repeat center center/cover;
+}
+
+.backgroundimage {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0;
+    padding-right: 0;
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(to right, #54362C, #BDAFAB, #54362C);
+}
+
+
+h1 {
+    width: fit-content;
+    background: -webkit-linear-gradient(#54362C, #000000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(3.0rem, 8vw, 8rem);
+    color: #ffffff;
+    font-weight: 400;
+    font-family: "Gluten", "Lumanosimo", cursive;
+}
+
+h1 img {
+    width: clamp(80px, 9vw, 130px);
+}
+
+
+#Hero p {
+    color: #ffffff;
+    background: -webkit-linear-gradient(#ffffff, #edebeb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: clamp(1.3rem, 3vw, 1.6rem);
+}
+
+#Hero .Brief {
+    font-size: 1em;
+}
+
+#Hero .btn-primary {
+    background-color: #54362C;
+    border: none;
+    transition: color 0.7s ease, background-color 0.7s ease, transform 0.7s ease, box-shadow 0.4s ease;
+}
+
+#Hero .btn-primary:hover {
+    transform: scale(1.07);
+    background-color: #54362C;
+    box-shadow: 2px 2px 2px 1px #B9ABA7;
+}
+
+#Hero .btn-primary:focus:active {
+    background-color: #B9ABA7;
+    color: #54362C;
+    box-shadow: 2px 2px 2px 1px #54362C;
+}
+
+.CTA2 {
+    background-color: transparent;
+    border: 2px solid #54362C;
+    color: #54362C;
+    transition: color 0.7s ease, background-color 0.7s ease, transform 0.7s ease, box-shadow 0.4s ease;
+}
+
+.CTA2:hover {
+    transform: scale(1.07);
+    background-color: #54362C;
+    color: #EDE6D0;
+    box-shadow: 2px 2px 2px 1px #B9ABA7;
+}
+
+.CTA2:focus:active {
+    background-color: #B9ABA7;
+    color: #54362C;
+    box-shadow: 2px 2px 2px 1px #54362C;
+}
+
+#hero_heading {
+    padding-top: 20vh;
+}
+
+/* hero end  */
+
+
+/* features  start*/
+
+.FeaturesBackground {
+    background-color: #465362;
+}
+
+#Features h2 {
+    color: #C2EABD;
+    text-decoration: underline overline #C2EABD;
+    text-underline-offset: 5px;
+    line-height: 1.5;
+}
+
+#Features .card {
+    background-color: #011936;
+    transition: transform 0.3s ease-in, box-shadow 0.3s ease-in;
+}
+
+#Features .card-text {
+    font-size: clamp(0.9rem, 2.2vw, 1.2rem);
+    color: #FFBB33;
+}
+
+#Features .card-title {
+    color: #FFC857;
+    font-size: clamp(1.2rem, 2.5vw, 2rem);
+}
+
+
+#Features .card:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 8px 0 #412234, 0 6px 20px 0 #412234;
+
+}
+
+
+/* features end */
+
+/* menu section start  */
+
+.MenuBackground {
+    background-color: #515751;
+}
+
+#Menu h2 {
+    text-decoration: underline overline #a3fbfd;
+    text-underline-offset: 5px;
+    line-height: 1.5;
+    color: #BEE7E8;
+}
+
+#Menu .menuDesc {
+    color: #E1F4F4;
+}
+
+#Menu .card-title {
+    color: #512D38;
+}
+
+#Menu p {
+    color: #2E4052;
+}
+
+#Menu .card {
+    background-color: #F5F9E9;
+}
+
+#Menu .btn-primary {
+    background-color: #3a0b21;
+}
+
+/* menu section end  */
+
+
+/* About section start  */
+
+#AboutUs .row {
+    --bs-gutter-x: 0;
+}
+
+#AboutUs {
+    background-color: #d9d9d9;
+}
+
+#AboutUs h2, #AboutUs h3 {
+    text-decoration: underline overline #353535;
+    text-underline-offset: 5px;
+    color: #284b63;
+}
+
+#AboutUs p {
+    color: #3c6e71;
+}
+
+/* about section end  */
+
+
+/* contact section start  */
+
+.contactBackground {
+    background-color: #233D4D;
+}
+
+#Contact .row {
+    --bs-gutter-x: 0;
+}
+
+#Contact h2 {
+    text-decoration: underline overline #689e9f;
+    text-underline-offset: 5px;
+    color: #E1F4F4;
+}
+
+#Contact label {
+    color: #E1F4F4;
+}
+
+#Contact .btn-primary {
+    background-color: #689E9F;
+    color: #E1F4F4;
+    border: none;
+    transition: color 0.7s ease, background-color 0.7s ease;
+}
+
+#Contact .btn-primary:hover {
+    background-color: #477c7c;
+    color: #c5d0d0;
+}
+
+#Contact .btn-primary:focus:active {
+    background-color: #477c7c;
+    color: #c5d0d0;
+}
+
+
+/* contact section end  */
+
+/* footer start  */
+
+footer {
+    background-color: #18020C;
+    color: #EDE6D0;
+    border-top: 4px solid rgb(255, 255, 255);
+}
+
+#Footer h2 {
+    text-decoration: underline #bbbbbb;
+    text-underline-offset: 5px;
+    color: #F87B1B;
+}
+
+#Footer .btn-primary {
+    background-color: #352929;
+    color: #e1d3d3;
+    border: none;
+    transition: color 0.7s ease, background-color 0.7s ease;
+}
+
+#Footer .btn-primary:hover {
+    background-color: #e1d3d3;
+    color: #352929;
+} 
+
+#Footer .btn-primary:focus:active {
+    background-color: #e1d3d3;
+    color: #352929;
+}
+
+hr {
+    background-color: white;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer a {
+    color: #c4ffff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+#social a {
+    border: 2px solid #c4ffff;
+    border-radius: 100%;
+    padding: 8px;
+    transition: background-color 0.5s ease, color 0.8s ease;
+}
+
+#social a:hover {
+    background-color: #c4ffff;
+    color: #20263e;
+}
+
+/* footer end  */
